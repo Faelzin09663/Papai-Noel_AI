@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-santa-red: #D42426;
+  --color-santa-green: #146B3A;
+  --color-santa-gold: #FFD700;
+  --font-sans: 'Nunito', 'Quicksand', sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased;
+  }
+}
